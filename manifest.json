@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:12:15.139Z",
+  "generatedAt": "2026-12-07T08:48:46.402Z",
   "groups": {
     "stations": {
       "updatedAt": "2026-12-06T20:49:27.968Z",
@@ -20,7 +20,7 @@
       ]
     },
     "geo": {
-      "updatedAt": "2026-12-06T20:50:29.023Z",
+      "updatedAt": "2026-12-07T08:48:25.918Z",
       "count": 552,
       "tier": "warm",
       "formats": [
@@ -74,7 +74,7 @@
       ]
     },
     "satnogs": {
-      "updatedAt": "2026-12-06T20:50:34.496Z",
+      "updatedAt": "2026-12-07T08:48:32.128Z",
       "count": 622,
       "tier": "warm",
       "formats": [
@@ -254,8 +254,8 @@
       ]
     },
     "fengyun-1c-debris": {
-      "updatedAt": "2026-12-06T20:50:39.360Z",
-      "count": 1992,
+      "updatedAt": "2026-12-07T08:48:36.844Z",
+      "count": 1991,
       "tier": "warm",
       "formats": [
         "tle",
@@ -347,16 +347,15 @@
       ]
     },
     "gps-ops": {
-      "updatedAt": "2026-12-06T20:49:32.717Z",
+      "updatedAt": "2026-12-07T08:47:15.115Z",
       "count": 32,
       "tier": "warm",
       "formats": [
-        "tle",
         "json"
       ]
     },
     "glo-ops": {
-      "updatedAt": "2026-12-06T20:49:36.978Z",
+      "updatedAt": "2026-12-07T08:47:31.809Z",
       "count": 25,
       "tier": "warm",
       "formats": [
@@ -365,7 +364,7 @@
       ]
     },
     "galileo": {
-      "updatedAt": "2026-12-06T20:49:41.246Z",
+      "updatedAt": "2026-12-07T08:47:36.603Z",
       "count": 32,
       "tier": "warm",
       "formats": [
@@ -374,7 +373,7 @@
       ]
     },
     "beidou": {
-      "updatedAt": "2026-12-06T20:49:45.551Z",
+      "updatedAt": "2026-12-07T08:47:40.907Z",
       "count": 37,
       "tier": "warm",
       "formats": [
@@ -383,7 +382,7 @@
       ]
     },
     "gnss": {
-      "updatedAt": "2026-12-06T20:49:49.857Z",
+      "updatedAt": "2026-12-07T08:47:45.221Z",
       "count": 151,
       "tier": "warm",
       "formats": [
@@ -392,7 +391,7 @@
       ]
     },
     "weather": {
-      "updatedAt": "2026-12-06T20:49:54.126Z",
+      "updatedAt": "2026-12-07T08:47:49.492Z",
       "count": 74,
       "tier": "warm",
       "formats": [
@@ -401,7 +400,7 @@
       ]
     },
     "noaa": {
-      "updatedAt": "2026-12-06T20:49:58.265Z",
+      "updatedAt": "2026-12-07T08:47:53.666Z",
       "count": 0,
       "tier": "warm",
       "formats": [
@@ -410,7 +409,7 @@
       ]
     },
     "goes": {
-      "updatedAt": "2026-12-06T20:50:03.131Z",
+      "updatedAt": "2026-12-07T08:47:58.386Z",
       "count": 6,
       "tier": "warm",
       "formats": [
@@ -419,7 +418,7 @@
       ]
     },
     "iridium-NEXT": {
-      "updatedAt": "2026-12-06T20:50:07.431Z",
+      "updatedAt": "2026-12-07T08:48:02.674Z",
       "count": 80,
       "tier": "warm",
       "formats": [
@@ -428,7 +427,7 @@
       ]
     },
     "planet": {
-      "updatedAt": "2026-12-06T20:50:11.705Z",
+      "updatedAt": "2026-12-07T08:48:06.955Z",
       "count": 115,
       "tier": "warm",
       "formats": [
@@ -437,7 +436,7 @@
       ]
     },
     "spire": {
-      "updatedAt": "2026-12-06T20:50:15.974Z",
+      "updatedAt": "2026-12-07T08:48:11.294Z",
       "count": 72,
       "tier": "warm",
       "formats": [
@@ -446,7 +445,7 @@
       ]
     },
     "globalstar": {
-      "updatedAt": "2026-12-06T20:50:20.267Z",
+      "updatedAt": "2026-12-07T08:48:15.584Z",
       "count": 28,
       "tier": "warm",
       "formats": [
@@ -455,7 +454,7 @@
       ]
     },
     "orbcomm": {
-      "updatedAt": "2026-12-06T20:50:24.655Z",
+      "updatedAt": "2026-12-07T08:48:19.889Z",
       "count": 14,
       "tier": "warm",
       "formats": [
@@ -466,8 +465,8 @@
   },
   "special": {
     "gpz": {
-      "updatedAt": "2026-12-06T20:50:43.991Z",
-      "count": 858,
+      "updatedAt": "2026-12-07T08:48:41.594Z",
+      "count": 857,
       "tier": "warm",
       "formats": [
         "tle",
@@ -475,7 +474,7 @@
       ]
     },
     "gpz-plus": {
-      "updatedAt": "2026-12-06T20:50:48.992Z",
+      "updatedAt": "2026-12-07T08:48:46.402Z",
       "count": 1718,
       "tier": "warm",
       "formats": [
