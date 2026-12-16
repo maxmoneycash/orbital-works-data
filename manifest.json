@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:20:39.403Z",
+  "generatedAt": "2026-12-16T22:04:54.908Z",
   "groups": {
     "stations": {
       "updatedAt": "2026-12-16T21:19:14.783Z",
@@ -281,11 +281,11 @@
       ]
     },
     "starlink": {
-      "updatedAt": "2026-12-10T06:02:30.580Z",
-      "count": 11159,
+      "updatedAt": "2026-12-16T22:00:37.420Z",
+      "count": 10540,
       "tier": "hot",
       "formats": [
-        "json"
+        "tle"
       ]
     },
     "oneweb": {
@@ -307,7 +307,7 @@
       ]
     },
     "hulianwang": {
-      "updatedAt": "2026-12-10T06:02:45.563Z",
+      "updatedAt": "2026-12-16T22:03:38.912Z",
       "count": 177,
       "tier": "hot",
       "formats": [
@@ -316,7 +316,7 @@
       ]
     },
     "kuiper": {
-      "updatedAt": "2026-12-10T06:02:50.683Z",
+      "updatedAt": "2026-12-16T22:04:13.731Z",
       "count": 391,
       "tier": "hot",
       "formats": [
