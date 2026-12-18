@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:37:41.923Z",
+  "generatedAt": "2026-12-18T17:21:56.183Z",
   "groups": {
     "stations": {
       "updatedAt": "2026-12-18T13:12:19.459Z",
@@ -119,16 +119,15 @@
       ]
     },
     "geodetic": {
-      "updatedAt": "2026-12-18T03:11:32.354Z",
+      "updatedAt": "2026-12-18T17:08:39.721Z",
       "count": 10,
       "tier": "cold",
       "formats": [
-        "tle",
         "json"
       ]
     },
     "engineering": {
-      "updatedAt": "2026-12-18T03:11:36.600Z",
+      "updatedAt": "2026-12-18T17:09:30.298Z",
       "count": 37,
       "tier": "cold",
       "formats": [
@@ -137,7 +136,7 @@
       ]
     },
     "education": {
-      "updatedAt": "2026-12-18T03:11:43.593Z",
+      "updatedAt": "2026-12-18T17:10:15.553Z",
       "count": 6,
       "tier": "cold",
       "formats": [
@@ -146,7 +145,7 @@
       ]
     },
     "resource": {
-      "updatedAt": "2026-12-18T03:11:47.932Z",
+      "updatedAt": "2026-12-18T17:11:03.784Z",
       "count": 166,
       "tier": "cold",
       "formats": [
@@ -155,7 +154,7 @@
       ]
     },
     "sarsat": {
-      "updatedAt": "2026-12-18T03:11:52.210Z",
+      "updatedAt": "2026-12-18T17:12:04.660Z",
       "count": 87,
       "tier": "cold",
       "formats": [
@@ -164,7 +163,7 @@
       ]
     },
     "dmc": {
-      "updatedAt": "2026-12-18T03:11:56.464Z",
+      "updatedAt": "2026-12-18T17:12:52.291Z",
       "count": 9,
       "tier": "cold",
       "formats": [
@@ -173,12 +172,11 @@
       ]
     },
     "tdrss": {
-      "updatedAt": "2026-12-18T03:12:00.730Z",
+      "updatedAt": "2026-12-18T17:13:42.872Z",
       "count": 24,
       "tier": "cold",
       "formats": [
-        "tle",
-        "json"
+        "tle"
       ]
     },
     "argos": {
